@@ -1,0 +1,23 @@
+al consultar los reportes, el servidor responde con la lista de reportes registrados en formato JSON, 
+permitiendo al cliente ver la información almacenada sin realizar cambios en ella.
+
+{
+  "tipo": "infraestructura",
+  "descripcion": "Calles en mal estado"
+}
+
+
+
+{
+  "mensaje": "Reporte registrado",
+  "reporte": {
+    "id": 1,
+    "tipo": "infraestructura",
+    "descripcion": "Calles en mal estado"
+  }
+}
+
+Al enviar este reporte mediante una solicitud POST, el servidor recibe la información en formato JSON,
+procesa y registra un nuevo reporte. Si todo funciona correctamente, devuelve una respuesta de
+confirmación indicando que el reporte fue registrado, junto con los datos enviados y, normalmente, un
+identificador (id) asignado al nuevo reporte.

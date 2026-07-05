@@ -1,0 +1,9 @@
+{
+  "tipo": "Servicios públicos",
+  "descripcion": "Hay una fuga de agua en la calle 10 con carrera 5."
+}
+
+{
+  "tipo": "Seguridad",
+  "descripcion": "El parque del barrio permanece sin vigilancia durante la noche."
+}
